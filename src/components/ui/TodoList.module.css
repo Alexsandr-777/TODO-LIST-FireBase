@@ -1,0 +1,132 @@
+.wrapper {
+	max-width: 700px;
+	margin: 40px auto;
+	padding: 24px;
+	border-radius: 12px;
+	background-color: #ffffff;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+	font-family: BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+.title {
+	margin: 0 0 20px;
+	text-align: center;
+	font-size: 28px;
+	font-weight: 700;
+	color: #171616;
+}
+
+.form {
+	margin-bottom: 16px;
+}
+.field {
+	display: flex;
+	gap: 8px;
+}
+.inputTask {
+	border: 1px solid #1b1a1a;
+}
+.inputTask {
+	flex: 1;
+	padding: 10px 12px;
+	border-radius: 8px;
+	border: 1px solid #d0cccc;
+	font-size: 14px;
+	outline: none;
+	transition:
+		border-color 0.2s,
+		box-shadow 0.2s;
+}
+.inputTask:focus {
+	border-color: #2ee769;
+	box-shadow: 0 0 0 2px rgba(37, 235, 80, 0.2);
+}
+.completedTask {
+	text-decoration: line-through;
+	opacity: 0.6;
+}
+.buttonsBar {
+	display: flex;
+	justify-content: space-between;
+	gap: 10px;
+	margin-top: 16px;
+}
+.button {
+	padding: 10px 14px;
+	border-radius: 8px;
+	border: none;
+	background-color: #5b26bd;
+	color: #fff;
+	font-size: 14px;
+	font-weight: 500;
+	cursor: pointer;
+	white-space: nowrap;
+	transition:
+		background-color 0.2s,
+		transform 0.1s,
+		box-shadow 0.2s;
+}
+.button:hover:not(:disabled) {
+	background-color: #270e56;
+	box-shadow: 0 2px 6px rgba(11, 33, 81, 0.4);
+}
+
+.button:active:not(:disabled) {
+	transform: translateY(1px);
+	box-shadow: none;
+}
+
+.button:disabled {
+	background-color: #cbd5f5;
+	color: #667085;
+	cursor: default;
+	box-shadow: none;
+}
+
+.search {
+	display: flex;
+	gap: 8px;
+	margin-bottom: 16px;
+}
+
+.searchTask {
+	flex: 1;
+	padding: 10px 12px;
+	border-radius: 8px;
+	border: 1px solid #ccc;
+	font-size: 14px;
+	outline: none;
+	transition:
+		border-color 0.2s,
+		box-shadow 0.2s;
+}
+
+.searchTask:focus {
+	border-color: #2ee769;
+	box-shadow: 0 0 0 2px rgba(37, 235, 80, 0.2);
+}
+.tasksList {
+	list-style: none;
+	padding: 0;
+	margin: 0 0 16px;
+}
+
+.tasksList li {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	padding: 8px 10px;
+	border-radius: 8px;
+	border: 1px solid #e5e7eb;
+	margin-bottom: 8px;
+	font-size: 14px;
+}
+
+.tasksList li:last-child {
+	margin-bottom: 0;
+}
+
+.tasksList input[type='checkbox'] {
+	width: 16px;
+	height: 16px;
+}
